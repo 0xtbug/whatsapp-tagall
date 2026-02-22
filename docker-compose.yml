@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  wa-tagall:
+    build: .
+    container_name: wa-tagall
+    restart: on-failure # Automatically restart the container if it crashes/errors
+    volumes:
+      - ./session:/app/session
